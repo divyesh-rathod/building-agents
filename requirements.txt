@@ -1,0 +1,11 @@
+# Gmail/Calendar sync agent - LangGraph
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-google-genai>=2.0.0  # Gemini API
+google-auth>=2.28.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.120.0
+python-dateutil>=2.9.0
+dateparser>=1.2.0
+python-dotenv>=1.0.0

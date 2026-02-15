@@ -1,0 +1,13 @@
+# Secrets and tokens
+credentials.json
+token.json
+
+# Local store
+sync_store.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
